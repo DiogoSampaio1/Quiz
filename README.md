@@ -67,4 +67,4 @@ Through this project, I gained practical experience in:
 
 **Diogo Sampaio**
 
-[GitHub](https://github.com/DiogoSampaio1) · [LinkedIn](YOUR_LINKEDIN_URL)
+[GitHub](https://github.com/DiogoSampaio1) · [LinkedIn](https://www.linkedin.com/in/diogosampaio12/)
