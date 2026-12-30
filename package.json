@@ -2,7 +2,7 @@
   "name": "quiz",
   "version": "1.0.0",
   "engines": {
-    "node": "18.x"
+    "node": "26.x"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
